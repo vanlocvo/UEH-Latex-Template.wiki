@@ -5,5 +5,5 @@
 > ** Vào [Overleaf](https://www.overleaf.com/) -> New project -> Upload Project -> Chọn file vừa tải về
 > <img width="800" alt="image" src="https://github.com/user-attachments/assets/68b593d9-4622-474f-a406-d0684004c8d5" />
 * Bước 3: Xong
-> <img width="1677" height="934" alt="image" src="https://github.com/user-attachments/assets/3557c07e-536e-4463-8ac5-4b2cd2a7f785" />
+> <img width="800" alt="image" src="https://github.com/user-attachments/assets/3557c07e-536e-4463-8ac5-4b2cd2a7f785" />
 
